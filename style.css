@@ -1,0 +1,205 @@
+:root {
+    --primary: #4F46E5;
+    --primary-hover: #4338CA;
+    --accent: #A855F7;
+    --secondary-bg: #E0E7FF;
+    --light-bg: #F9FAFB;
+    --dark-text: #111827;
+    --body-text: #374151;
+    --border: #D1D5DB;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--light-bg);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: var(--body-text);
+}
+
+.page-container {
+    padding: 2rem;
+    max-width: 450px;
+    width: 100%;
+}
+
+.form-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+}
+
+.form-toggle {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+    background-color: var(--secondary-bg);
+    border-radius: 9999px;
+    padding: 0.25rem;
+}
+
+.form-toggle button {
+    flex: 1;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--body-text);
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    border-radius: 9999px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.form-toggle button.active {
+    background-color: var(--primary);
+    color: white;
+}
+
+.form-heading {
+    text-align: center;
+    color: var(--dark-text);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.form {
+    display: none;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.form.active {
+    display: flex;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--dark-text);
+    margin-bottom: 0.5rem;
+}
+
+.input-group input {
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    color: var(--body-text);
+    background-color: var(--light-bg);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+}
+
+.forgot-password {
+    text-align: right;
+    font-size: 0.875rem;
+    color: var(--body-text);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.forgot-password:hover {
+    color: var(--primary);
+}
+
+.cta-button {
+    background-color: var(--primary);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.cta-button:hover {
+    background-color: var(--primary-hover);
+}
+
+.social-login-text {
+    text-align: center;
+    margin: 1.5rem 0 1rem;
+    position: relative;
+    font-size: 0.875rem;
+    color: var(--body-text);
+}
+
+.social-login-text::before, .social-login-text::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background-color: var(--border);
+}
+
+.social-login-text::before {
+    left: 0;
+}
+
+.social-login-text::after {
+    right: 0;
+}
+
+.social-buttons {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+}
+
+.social-button {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background-color: white;
+    color: var(--body-text);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.social-button:hover {
+    background-color: var(--light-bg);
+    border-color: var(--primary);
+}
+
+.social-icon {
+    width: 20px;
+    height: 20px;
+    color: var(--primary);
+}
+
+@media (max-width: 500px) {
+    .form-card {
+        padding: 1rem;
+    }
+    .social-buttons {
+        flex-direction: column;
+    }
+}
